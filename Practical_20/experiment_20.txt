@@ -1,0 +1,26 @@
+practical_20
+Experiment 20
+
+Aim
+Write user-defined functions for: (a) calculating factorial, (b) checking prime number, and (c) swapping two numbers.
+
+
+Concept Used
+Function declaration, definition and calling; call by value (factorial, prime) and call by reference using pointers (swap); return types; recursion-free loop for factorial.
+
+
+Explanation
+This program organizes three distinct tasks into modular user-defined functions. Factorial and prime checks pass arguments by value to compute and return results, whereas swap() passes variable memory addresses using pointers (call by reference) to directly exchange their original values.
+
+
+================================================================================
+Expected Output
+Enter a number for factorial : 5
+Factorial of 5 = 120
+
+Enter a number to check prime: 17
+17 is a prime number
+
+Enter two numbers to swap : 10 20
+Before swapping: a = 10, b = 20
+After swapping : a = 20, b = 10
