@@ -1,0 +1,22 @@
+practical_15
+Experiment 15
+
+Aim
+Write the following programs using switch case statement: (i) To check that an input alphabet is vowel or consonant (ii) To check whether a number is positive, negative or zero.
+
+
+Concept Used
+switch-case statement, case labels, break, fall-through of cases to group vowels, default case, tolower() from ctype.h, converting a range of values into case constants (sign of a number).
+
+
+Explanation
+This program demonstrates two creative uses of switch-case: grouping multiple vowel cases together without breaks to identify vowels versus consonants, and evaluating a relational expression ((num > 0) - (num < 0)) to switch cleanly on 1, -1, or 0 for number signs.
+
+
+================================================================================
+Expected Output
+Enter an alphabet: e
+e is a Vowel
+
+Enter a number : -7
+-7 is Negative
