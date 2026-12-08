@@ -1,0 +1,13 @@
+Experiment 4
+Concept used: Variables and data types (char array, int, float), scanf() for input, printf() with format specifiers 
+                (%s, %d, %f), field width and precision, arithmetic for total and percentage.
+
+  =====================================================================================================================
+  Expected output:
+Name: Manpreet Singh
+Age: 18 years
+Subject 1: 78.00
+Subject 2: 85.00
+Subject 3: 91.00
+Total: 254.00
+Percentage: 84.67 %
