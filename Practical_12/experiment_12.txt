@@ -1,0 +1,19 @@
+practical_12
+Experiment 12
+
+Aim
+Create a program to check a number is Armstrong or not using for loop.
+
+
+Concept Used
+for loop, extraction of digits using % and / operators, counting digits, power calculation using a nested loop. A number is Armstrong if the sum of its digits each raised to the power of the number of digits equals the number itself (e.g. 153 = 1³ + 5³ + 3³).
+
+
+Explanation
+This program first counts how many digits are in the entered number using a for loop. It then isolates each digit using modulus and division, raises each digit to the power of the total digit count, sums those powers, and checks if the total equals the original number.
+
+
+================================================================================
+Expected Output
+Enter a number: 153
+153 is an Armstrong number
