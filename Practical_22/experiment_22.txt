@@ -1,0 +1,30 @@
+practical_22
+Experiment 22
+
+Aim
+Create a program to store marks of students in an array, calculate total, average, and find highest/lowest marks. Also implement a 2D array for matrix addition.
+
+
+Concept Used
+One-dimensional array declaration, input and traversal using loops, finding maximum and minimum, two-dimensional array (matrix), nested loops for element-wise addition.
+
+
+Explanation
+This program first uses a 1D array to store student marks and iterates through it to calculate the sum, average, highest, and lowest scores. In the second part, it uses 2D arrays and nested loops to add corresponding elements of two 2x2 matrices.
+
+
+================================================================================
+Expected Output
+Enter number of students: 5
+Enter marks of 5 students: 67 89 45 92 78
+Total   = 371
+Average = 74.20
+Highest = 92
+Lowest  = 45
+
+Enter elements of first 2x2 matrix : 1 2 3 4
+Enter elements of second 2x2 matrix: 5 6 7 8
+
+Sum of the matrices:
+   6   8
+  10  12
