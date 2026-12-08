@@ -1,0 +1,20 @@
+practical_13
+Experiment 13
+
+Aim
+Create a program to count the digits in a number and then print the reverse of the number also.
+
+
+Concept Used
+while loop, modulus (%) and division (/) operators for digit extraction, building the reversed number using rev = rev * 10 + digit.
+
+
+Explanation
+This program uses a while loop to repeatedly strip the last digit of a number with % 10 and remove it with / 10. During each pass, it increments a digit counter and appends the extracted digit to build the reversed number.
+
+
+================================================================================
+Expected Output
+Enter a number: 12345
+Number of digits in 12345 = 5
+Reverse of 12345 = 54321
