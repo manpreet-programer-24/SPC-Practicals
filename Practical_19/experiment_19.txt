@@ -1,0 +1,20 @@
+practical_19
+Experiment 19
+
+Aim
+Write program to Display Prime Numbers Between Intervals Using Function.
+
+
+Concept Used
+User-defined function with arguments and return value, function prototype, nested loops, prime number test (a number is prime if it has no divisor from 2 to its square root).
+
+
+Explanation
+This program separates prime-checking logic into a reusable isPrime() function. The main() function loops through every integer between the user's lower and upper limits, calling isPrime() on each number and printing only the ones that return true.
+
+
+================================================================================
+Expected Output
+Enter lower and upper limit: 10 50
+Prime numbers between 10 and 50 are:
+11 13 17 19 23 29 31 37 41 43 47 
