@@ -1,0 +1,19 @@
+practical_14
+Experiment 14
+
+Aim
+Implement a program to generate the Fibonacci series.
+
+
+Concept Used
+Fibonacci series (each term is the sum of the previous two terms: 0, 1, 1, 2, 3, 5, ...), for loop, swapping/updating variables.
+
+
+Explanation
+This program generates the Fibonacci sequence up to a user-specified number of terms. Starting with 0 and 1, a for loop prints the current term and updates the two tracking variables by adding them together in each iteration.
+
+
+================================================================================
+Expected Output
+Enter number of terms: 10
+Fibonacci series : 0 1 1 2 3 5 8 13 21 34
