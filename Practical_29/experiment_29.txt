@@ -1,0 +1,30 @@
+practical_29
+Experiment 29
+
+Aim
+Implement in C to store the information of five employees using both concepts i.e. array of structure and array within structure.
+
+
+Concept Used
+Array of structures (employee records e[5]) and array within a structure (name as a char array and monthly salary as a float array inside struct), nested loops, computing total salary from the inner array.
+
+
+Explanation
+This program combines an array of 5 Employee structures with inner arrays inside each structure to store the employee's name and 3 months of salary data. Nested loops read the monthly salaries, sum them into a total field, and print all employee records in a table.
+
+
+================================================================================
+Expected Output
+Enter id, name and 3 months salary of employee 1: 1 Aman 25000 25000 26000
+Enter id, name and 3 months salary of employee 2: 2 Priya 30000 31000 30500
+Enter id, name and 3 months salary of employee 3: 3 Karan 22000 22000 23000
+Enter id, name and 3 months salary of employee 4: 4 Simran 28000 28500 29000
+Enter id, name and 3 months salary of employee 5: 5 Vikas 35000 35000 36000
+
+ID    Name         Month 1    Month 2    Month 3    Total
+------------------------------------------------------------
+1     Aman         25000.00   25000.00   26000.00   76000.00
+2     Priya        30000.00   31000.00   30500.00   91500.00
+3     Karan        22000.00   22000.00   23000.00   67000.00
+4     Simran       28000.00   28500.00   29000.00   85500.00
+5     Vikas        35000.00   35000.00   36000.00   106000.00
