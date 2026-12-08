@@ -1,0 +1,26 @@
+practical_26
+Experiment 26
+
+Aim
+Implement a structure for student details. Store multiple students in an array and display their information.
+
+
+Concept Used
+User-defined data type using struct, structure members (roll number, name, marks), array of structures, accessing members with the dot (.) operator.
+
+
+Explanation
+This program groups a student's roll number, name, and marks into a custom Student structure. It creates an array of three Student structures to read records for multiple students and displays them in a formatted table using the dot operator.
+
+
+================================================================================
+Expected Output
+Enter roll no, name and marks of student 1: 101 Amit 88.5
+Enter roll no, name and marks of student 2: 102 Neha 92
+Enter roll no, name and marks of student 3: 103 Rohan 76.25
+
+Roll No  Name            Marks
+-----------------------------------
+101      Amit            88.50
+102      Neha            92.00
+103      Rohan           76.25
