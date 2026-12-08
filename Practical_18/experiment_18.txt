@@ -1,0 +1,25 @@
+practical_18
+Experiment 18
+
+Aim
+Write programs for: (a) printing first 10 Fibonacci numbers, (b) sum of even numbers till N, (c) use break/continue/goto in a loop.
+
+
+Concept Used
+Loops (for, while), conditional statements, modulus operator to test even numbers, jump statements break (exit loop), continue (skip an iteration) and goto (jump to a label).
+
+
+Explanation
+This program combines three loop tasks: printing the first 10 Fibonacci numbers, summing even integers up to N by incrementing by 2, and demonstrating how continue skips an iteration, break exits a loop early, and goto jumps to a labeled statement.
+
+
+================================================================================
+Expected Output
+(a) First 10 Fibonacci numbers: 0 1 1 2 3 5 8 13 21 34 
+
+(b) Enter N : 20
+Sum of even numbers till 20 = 110
+
+(c) Using continue (skip multiples of 3): 1 2 4 5 7 8 10 
+    Using break (stop when i = 6)        : 1 2 3 4 5 
+    Using goto (print 1 to 5)            : 1 2 3 4 5 
