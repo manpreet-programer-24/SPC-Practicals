@@ -1,0 +1,25 @@
+practical_24
+Experiment 24
+
+Aim
+Write a program to Multiply Two Matrices Using Multi-Dimensional Arrays.
+
+
+Concept Used
+Two-dimensional arrays, matrix multiplication rule (columns of first matrix must equal rows of second matrix), three nested loops: C[i][j] = sum of A[i][k] * B[k][j].
+
+
+Explanation
+This program first verifies whether matrix multiplication is valid by checking if the first matrix's columns match the second matrix's rows. It then uses three nested loops to compute the dot products of rows and columns, storing the resulting product matrix.
+
+
+================================================================================
+Expected Output
+Enter rows and columns of first matrix : 2 3
+Enter rows and columns of second matrix: 3 2
+Enter elements of first matrix : 1 2 3 4 5 6
+Enter elements of second matrix: 7 8 9 10 11 12
+
+Product matrix (2 x 2):
+    58    64
+   139   154
