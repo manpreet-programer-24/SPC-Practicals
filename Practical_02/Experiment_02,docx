@@ -1,0 +1,8 @@
+Experiment 2
+Concept used: Structure of a C program, header file (#include), main() function, single-line (//) and multi-line 
+                  (/* */) comments, printf(), escape sequence (\n), return statement and semicolon.
+
+=======================================================================================================================
+Expected output:
+Hello, C!
+Welcome to Structured Programming Concepts
