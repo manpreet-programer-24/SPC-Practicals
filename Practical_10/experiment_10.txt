@@ -1,0 +1,20 @@
+practical_10
+Experiment 10
+
+Aim
+Create a program that calculates grades based on marks using if-else and else-if ladder. Implement a switch-case for displaying grade remarks.
+
+
+Concept Used
+Decision making statements: if-else if-else ladder with relational and logical operators, switch-case statement with break and default, char data type.
+
+
+Explanation
+This program validates a student's marks and uses an if-else-if ladder to assign a letter grade based on score thresholds. Afterward, a switch-case statement matches the assigned grade character to print a corresponding performance remark.
+
+
+================================================================================
+Expected Output
+Enter marks (0-100): 82
+Marks = 82, Grade = B
+Remarks: Excellent
