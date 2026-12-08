@@ -1,0 +1,32 @@
+practical_16
+Experiment 16
+
+Aim
+Write a program to print the following patterns: (a) left-aligned triangle of increasing stars (1 to 6) and (b) right-aligned triangle of increasing stars (1 to 6).
+
+
+Concept Used
+Nested for loops (outer loop for rows, inner loops for spaces and stars), printing spaces for alignment, newline after each row.
+
+
+Explanation
+This program uses nested for loops where the outer loop controls the row number and inner loops print the characters per row. For the right-aligned triangle, an extra inner loop prints leading spaces before the stars to push them to the right.
+
+
+================================================================================
+Expected Output
+Pattern (a)
+*
+* *
+* * *
+* * * *
+* * * * *
+* * * * * *
+
+Pattern (b)
+          *
+        * *
+      * * *
+    * * * *
+  * * * * *
+* * * * * *
