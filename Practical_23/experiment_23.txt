@@ -1,0 +1,23 @@
+practical_23
+Experiment 23
+
+Aim
+Practice while an array of integers is given, find all duplicates.
+
+
+Concept Used
+Arrays, nested loops for comparing elements, counting occurrences, using a visited marker so that each duplicate is reported only once.
+
+
+Explanation
+This program finds repeating numbers in an array by comparing each element against all subsequent elements using nested loops. A parallel visited array flags indices that have already been matched so each duplicate value and its frequency are printed only once.
+
+
+================================================================================
+Expected Output
+Enter number of elements: 8
+Enter 8 integers: 4 2 7 2 9 4 4 1
+
+Duplicate elements:
+4 occurs 3 times
+2 occurs 2 times
