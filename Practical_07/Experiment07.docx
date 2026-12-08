@@ -1,0 +1,63 @@
+
+Experiment 7
+
+Aim
+Implement a program to perform arithmetic, relational, logical, assignment, increment/decrement and bitwise
+  operations. Display results clearly.
+
+
+Concept Used
+Operators in C: arithmetic (+ - * / %), relational (== != > < >= <=), logical (&& || !), assignment (= += -=
+    *= /= %=), increment/decrement (++ --, prefix and postfix), bitwise (& | ^ ~ << >>).
+
+
+Explanation
+This program demonstrates all major operator categories in C using sample integer values. It shows math 
+calculations, boolean comparisons (1 for true, 0 for false), shorthand assignments, the difference between prefix 
+  and postfix increments, and bit-level manipulations.
+
+
+================================================================================
+Expected Output
+a = 12, b = 5
+
+--- Arithmetic Operators ---
+a + b = 17
+a - b = 7
+a * b = 60
+a / b = 2
+a % b = 2
+
+--- Relational Operators ---
+a == b : 0
+a != b : 1
+a > b  : 1
+a < b  : 0
+a >= b : 1
+a <= b : 0
+
+--- Logical Operators ---
+(a > 10 && b > 10) : 0
+(a > 10 || b > 10) : 1
+!(a > b)           : 0
+
+--- Assignment Operators ---
+c += b : 17
+c -= b : 12
+c *= b : 60
+c /= b : 12
+c %= b : 2
+
+--- Increment / Decrement ---
+y = x++ -> y = 10, x = 11
+y = ++x -> y = 12, x = 12
+y = x-- -> y = 12, x = 11
+y = --x -> y = 10, x = 10
+
+--- Bitwise Operators ---
+a & b  = 4
+a | b  = 13
+a ^ b  = 9
+~a     = -13
+a << 1 = 24
+a >> 1 = 6
