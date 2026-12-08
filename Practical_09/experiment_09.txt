@@ -1,0 +1,32 @@
+practical_9
+Experiment 9
+
+Aim
+Write a program to evaluate each of the following equations: (i) V = u + at (ii) S = ut + (1/2)at² (iii) T = 2*a + √b + 9c (iv) H = √(b² + p²).
+
+
+Concept Used
+Arithmetic expressions and operator precedence, float variables, math.h library functions sqrt() and pow(), linking the math library (-lm).
+
+
+Explanation
+This program translates four standard physics and geometry formulas into C expressions. It takes floating-point inputs from the user and leverages the math.h library functions pow() for exponents and sqrt() for square roots to compute and print each result.
+
+
+================================================================================
+Expected Output
+(i) V = u + at
+Enter u, a and t: 10 2 5
+V = 20.00
+
+(ii) S = ut + 1/2 at^2
+Enter u, a and t: 10 2 5
+S = 75.00
+
+(iii) T = 2*a + sqrt(b) + 9c
+Enter a, b and c: 3 16 2
+T = 28.00
+
+(iv) H = sqrt(b^2 + p^2)
+Enter b and p: 3 4
+H = 5.00
