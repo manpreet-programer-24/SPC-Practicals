@@ -1,0 +1,21 @@
+practical_27
+Experiment 27
+
+Aim
+Create a program to add two distances in inch & feet using the concept of structures.
+
+
+Concept Used
+Structure with members feet and inch, passing structure variables, conversion rule 1 foot = 12 inches, handling carry when inches become 12 or more.
+
+
+Explanation
+This program defines a Distance structure containing integer feet and floating-point inches. After adding two input distances together, a while loop converts every 12 inches into 1 extra foot so the final measurement is properly normalized.
+
+
+================================================================================
+Expected Output
+Enter first distance (feet inch) : 5 8.5
+Enter second distance (feet inch): 3 7.5
+
+Sum of distances = 9 feet 4.0 inches
