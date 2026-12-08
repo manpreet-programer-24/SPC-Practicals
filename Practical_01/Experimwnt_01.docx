@@ -1,0 +1,39 @@
+Experiment 1
+Concept used: Installing a C compiler and setting up an IDE; writing, compiling and running a simple C program; program structure (header file, main() function, statements); #include; compilation flow: source code → preprocessing → compilation → assembly → linking → executable → execution.
+Steps:
+1. Install Code::Blocks with MinGW included.
+2. Open Code::Blocks, go to Settings → Compiler, select GNU GCC Compiler and set it as default.
+3. Create a Console Application project, select C, enter the project name and location, and open main.c.
+4. Write the Hello World program.
+5. Click Build and Run, or compile using GCC from the command line.
+
+Step 2: Set Up Code::Blocks
+• Launch Code::Blocks from the Start menu or desktop shortcut.
+• Configure the compiler: go to Settings → Compiler.
+• Select GNU GCC Compiler and click Set as Default.
+
+  
+Step 3: Write the "Hello, World!" Program
+• Go to File → New → Project.
+• Select Console Application and click Go.
+• Click Next, select C as the language, and click Next.
+• Enter a project title (e.g., HelloWorld), choose a location to save the project, click
+Next and then Finish.
+• In the Project pane on the left, expand Sources and double-click on main.c to open the
+file.
+• Write the code:  
+  
+  Step 4: Compile and Run the Program
+• Click the Build and Run button (green arrow icon) to compile and execute the
+program.
+3
+• Alternatively, from the command line with GCC: gcc hello.c -o hello and then run ./
+hello (hello.exe on Windows).
+• You should see "Hello, World!" printed in the console window.
+  
+
+ 
+  ===========================================================================================================================
+   Expected output:
+  
+  Hello, World!
