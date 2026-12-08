@@ -1,0 +1,12 @@
+Experiment 3
+Concept used: Preprocessor directives (#include, #define, #undef, #ifdef, #ifndef, #endif), object-like macro,
+          function-like macro and conditional compilation. Comments are removed by the preprocessor before compilation.
+
+======================================================================================================================
+Expected output:
+Value of PI : 3.14159
+Area of circle (r = 5) : 78.54
+Square of 7 : 49
+Maximum of 12 and 20 : 20
+DEBUG mode is ON
+DEBUG mode is now OFF (macro removed using #undef)
