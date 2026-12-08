@@ -1,0 +1,30 @@
+
+Experiment 5
+
+Aim
+Declare variables of different types (int, float, char) and constants. Assign values and print them. Experiment
+  with naming conventions and scope.
+
+
+Concept Used
+Declaration and initialization of variables, basic data types (int, float, double, char), constants using const 
+  keyword and #define, rules for naming identifiers (letters, digits, underscore; cannot start with a digit; 
+  keywords not allowed; case sensitive), camelCase and snake_case styles.
+
+
+Explanation
+This program declares variables of different data types along with read-only constants using #define and const.
+It demonstrates C's case sensitivity by treating differently capitalized variable names as distinct and shows how 
+    regular variables can be updated while constants remain fixed.
+
+
+================================================================================
+Expected Output
+College       : Chitkara University
+Age (int)     : 18
+CGPA (float)  : 8.75
+Distance      : 12.4568 km
+Grade (char)  : A
+Constant PI   : 3.14159
+marks = 70, Marks = 80, MARKS = 90
+Age next year: 19
