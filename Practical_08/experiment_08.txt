@@ -1,0 +1,27 @@
+practical_8
+Experiment 8
+
+Aim
+Write a program using ternary operator to find the maximum of three numbers. Perform type casting between int, float, and char types.
+
+
+Concept Used
+Conditional (ternary) operator ?:, nested ternary expression, implicit and explicit type conversion (type) expression, ASCII value of a character.
+
+
+Explanation
+This program uses a compact nested ternary expression to determine the largest of three user-entered integers without using if-else blocks. It then demonstrates explicit type casting to preserve decimal precision during integer division and to convert between characters and their numeric ASCII values.
+
+
+================================================================================
+Expected Output
+Enter three numbers: 45 78 62
+Maximum number is 78
+
+--- Type Casting ---
+Integer division   17/5        = 3
+With casting       (float)17/5 = 3.40
+float to int       (int)7.89   = 7
+char to int        (int)'A'    = 65
+int to char        (char)(ch+2)= C
+int to float       (float)i    = 17.0
