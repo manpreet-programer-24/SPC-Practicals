@@ -1,0 +1,28 @@
+practical_21
+Experiment 21
+
+Aim
+Experiment with auto, static, register, and extern variables.
+
+
+Concept Used
+Storage classes in C: auto (default local variable, created on every call), static (retains its value between function calls), register (hint to store variable in CPU register for fast access) and extern (global variable declared once and used across functions/files).
+
+
+Explanation
+This program illustrates how C's four storage classes control variable lifetime and scope. It shows auto resetting on each function call while static remembers its previous value, uses register for a fast loop counter, and accesses a file-wide global variable with extern.
+
+
+================================================================================
+Expected Output
+--- auto vs static ---
+auto a = 1, static s = 1
+auto a = 1, static s = 2
+auto a = 1, static s = 3
+
+--- register ---
+Sum of 1 to 100 computed using register variable = 5050
+
+--- extern ---
+Value of extern globalVar = 100
+Modified globalVar        = 250
