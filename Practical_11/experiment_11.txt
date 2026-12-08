@@ -1,0 +1,19 @@
+practical_11
+Experiment 11
+
+Aim
+Create a program using while loop to print the sum of first n natural numbers.
+
+
+Concept Used
+Iteration using the while loop: initialization, condition and update of the loop variable; accumulator variable.
+
+
+Explanation
+This program asks the user for a positive integer n and uses a while loop to repeatedly add every integer from 1 up to n into a running total variable before printing the final sum.
+
+
+================================================================================
+Expected Output
+Enter the value of n: 10
+Sum of first 10 natural numbers = 55
