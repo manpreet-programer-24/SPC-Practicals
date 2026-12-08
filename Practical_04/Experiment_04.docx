@@ -1,13 +1,31 @@
-Experiment 4
-Concept used: Variables and data types (char array, int, float), scanf() for input, printf() with format specifiers 
-                (%s, %d, %f), field width and precision, arithmetic for total and percentage.
 
-  =====================================================================================================================
-  Expected output:
-Name: Manpreet Singh
-Age: 18 years
-Subject 1: 78.00
-Subject 2: 85.00
-Subject 3: 91.00
-Total: 254.00
-Percentage: 84.67 %
+Experiment 4
+
+Aim
+Write a C program to take user input of name, age, and marks in three subjects. Print the details in a formatted way.
+
+
+Concept Used
+Variables and data types (char array, int, float), scanf() for input, printf() with format specifiers (%s, %d, %f), 
+field width and precision, arithmetic for total and percentage.
+
+
+Explanation
+This program reads a user's full name, age, and three subject scores from the keyboard using scanf(). It then calculates
+the total and average percentage, displaying all details neatly aligned using format specifiers and field width formatting.
+
+
+================================================================================
+Expected Output
+Enter your name: Manpreet Singh
+Enter your age : 18
+Enter marks in three subjects: 78 85 91
+
+----- STUDENT DETAILS -----
+Name       : Manpreet Singh
+Age        : 18 years
+Subject 1  :  78.00
+Subject 2  :  85.00
+Subject 3  :  91.00
+Total      : 254.00
+Percentage :  84.67 %
