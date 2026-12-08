@@ -1,0 +1,79 @@
+practical_30
+Experiment 30
+
+Aim
+Write a menu driven program to show the use of in-built string functions like strlen, strcat, strcpy, strrev etc.
+
+
+Concept Used
+Strings as character arrays, string.h functions strlen() (length), strcpy() (copy), strcat() (concatenate), strcmp() (compare), reversing a string (strrev() is not part of standard C, so it is written as a user-defined function), menu driven program using do-while loop and switch-case.
+
+
+Explanation
+This program uses a do-while loop and switch-case menu to demonstrate string operations on two user-input strings. It showcases standard string.h functions (strlen, strcpy, strcat, strcmp) alongside a custom reverse() helper function to reverse a string in place.
+
+
+================================================================================
+Expected Output
+Enter first string : Programming
+Enter second string : Language
+
+===== STRING FUNCTIONS MENU =====
+1. Length of string (strlen)
+2. Copy string (strcpy)
+3. Concatenate strings (strcat)
+4. Compare strings (strcmp)
+5. Reverse string (strrev)
+6. Exit
+Enter your choice: 1
+Length of "Programming" = 11
+
+===== STRING FUNCTIONS MENU =====
+1. Length of string (strlen)
+2. Copy string (strcpy)
+3. Concatenate strings (strcat)
+4. Compare strings (strcmp)
+5. Reverse string (strrev)
+6. Exit
+Enter your choice: 2
+After strcpy, copied string = Programming
+
+===== STRING FUNCTIONS MENU =====
+1. Length of string (strlen)
+2. Copy string (strcpy)
+3. Concatenate strings (strcat)
+4. Compare strings (strcmp)
+5. Reverse string (strrev)
+6. Exit
+Enter your choice: 3
+After strcat, string = ProgrammingLanguage
+
+===== STRING FUNCTIONS MENU =====
+1. Length of string (strlen)
+2. Copy string (strcpy)
+3. Concatenate strings (strcat)
+4. Compare strings (strcmp)
+5. Reverse string (strrev)
+6. Exit
+Enter your choice: 4
+"Programming" is greater than "Language"
+
+===== STRING FUNCTIONS MENU =====
+1. Length of string (strlen)
+2. Copy string (strcpy)
+3. Concatenate strings (strcat)
+4. Compare strings (strcmp)
+5. Reverse string (strrev)
+6. Exit
+Enter your choice: 5
+Reverse of "Programming" = gnimmargorP
+
+===== STRING FUNCTIONS MENU =====
+1. Length of string (strlen)
+2. Copy string (strcpy)
+3. Concatenate strings (strcat)
+4. Compare strings (strcmp)
+5. Reverse string (strrev)
+6. Exit
+Enter your choice: 6
+Exiting...
