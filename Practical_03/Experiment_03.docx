@@ -1,12 +1,28 @@
-Experiment 3
-Concept used: Preprocessor directives (#include, #define, #undef, #ifdef, #ifndef, #endif), object-like macro,
-          function-like macro and conditional compilation. Comments are removed by the preprocessor before compilation.
 
-======================================================================================================================
-Expected output:
-Value of PI : 3.14159
-Area of circle (r = 5) : 78.54
-Square of 7 : 49
+Experiment 3
+
+Aim
+Write a program using macros and preprocessor directives. Use #define to create constants and include 
+stdio.h in your code. Demonstrate the effect of comments in your code.
+
+
+Concept Used
+Preprocessor directives (#include, #define, #undef, #ifdef/#ifndef/#endif), object-like macro (symbolic constant),
+function-like macro, conditional compilation. Comments are removed by the preprocessor before compilation, so they 
+have no effect on the output.
+
+
+Explanation
+This program shows how preprocessor directives modify code before compilation begins. It defines constant and
+function-like macros using #define, checks and removes macros conditionally with #ifdef and #undef, and illustrates 
+that comments are completely ignored during execution.
+
+
+================================================================================
+Expected Output
+Value of PI        : 3.14159
+Area of circle (r=5): 78.54
+Square of 7        : 49
 Maximum of 12 and 20 : 20
 DEBUG mode is ON
 DEBUG mode is now OFF (macro removed using #undef)
