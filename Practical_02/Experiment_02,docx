@@ -1,8 +1,22 @@
 Experiment 2
-Concept used: Structure of a C program, header file (#include), main() function, single-line (//) and multi-line 
-                  (/* */) comments, printf(), escape sequence (\n), return statement and semicolon.
 
-=======================================================================================================================
-Expected output:
+Aim
+Write a simple C program to print "Hello, C!" on the screen. Include comments, experiment with main() function and 
+basic syntax. Compile and run the program.
+
+
+Concept Used
+Structure of a C program, header file (#include), main() function, single-line (//) and multi-line (/* */) comments,
+printf() function, escape sequence (\n), return statement, semicolon as statement terminator.
+
+
+Explanation
+This program demonstrates the basic structure of a C file by including the standard input-output library and starting 
+execution inside the main() function. It uses single-line and multi-line comments for documentation, prints text onto
+the console using printf(), and returns 0 to signal successful completion.
+
+
+================================================================================
+Expected Output
 Hello, C!
 Welcome to Structured Programming Concepts
